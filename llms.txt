@@ -28,6 +28,9 @@
 ## Статьи
 
 - https://photo.fitness-ai.ru/articles/razbor-obraza-po-foto/
+- https://photo.fitness-ai.ru/articles/procent-zhira-i-osanka-po-foto/
+- https://photo.fitness-ai.ru/articles/video-razbor-360-po-video/
+- https://photo.fitness-ai.ru/articles/ocenka-lica-i-pricheski-bez-ballov/
 - https://photo.fitness-ai.ru/articles/somatotype-ai-analysis/
 - https://photo.fitness-ai.ru/articles/before-after-progress-tracking/
 - https://photo.fitness-ai.ru/articles/ai-coach-psychological-comfort/
