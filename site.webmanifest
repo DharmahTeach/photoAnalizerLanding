@@ -1,7 +1,8 @@
 {
-  "name": "Your Website",
-  "short_name": "Website",
-  "description": "Description of your website",
+  "name": "Body Metrics — оценка внешности и фигуры по фото",
+  "short_name": "Body Metrics",
+  "description": "Лицо, причёска, одежда и силуэт в Telegram. Оценка фигуры по фото: осанка, пропорции и процент жира.",
+  "start_url": "/",
   "icons": [
     {
       "src": "/android-chrome-192x192.png",
@@ -14,7 +15,7 @@
       "type": "image/png"
     }
   ],
-  "theme_color": "#ffffff",
+  "theme_color": "#6366F1",
   "background_color": "#ffffff",
   "display": "standalone"
 }
