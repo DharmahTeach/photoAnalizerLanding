@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://photo.fitness-ai.ru/sitemap.xml
+Sitemap: https://body-metrics.ru/sitemap.xml

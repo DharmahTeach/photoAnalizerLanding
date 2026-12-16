@@ -2,7 +2,7 @@
 
 > Telegram-бот ИИ-оценки фигуры по фото нейросетью и видео 360°: ориентировочный % жира, осанка, пропорции и тип телосложения (соматотип) с переносом в FitnessAI. Отдельной страницей и режимом доступен разбор внешности и образа (одежда, причёска, макияж) без баллов красоты. Не медицинский диагноз.
 
-Сайт: https://photo.fitness-ai.ru/
+Сайт: https://body-metrics.ru/
 Бот: https://t.me/BodyMetrics_bot
 Связанный продукт: FitnessAI — https://fitness-ai.ru/ (@FitnessPlusAI_Bot)
 Язык: русский
@@ -15,7 +15,7 @@
 - Сравнение «до/после» и прогноз динамики на 90 дней
 - Передача метрик в FitnessAI для плана тренировок (единый Premium)
 - Приватный разбор без записи в обычную историю отчётов
-- Отдельный режим «Разбор образа» (https://photo.fitness-ai.ru/ocenka-vneshnosti-po-foto/): оценка внешности по фото (одежда, силуэт, причёска и макияж) без баллов красоты. Не входит в фитнес-статистику
+- Отдельный режим «Разбор образа» (https://body-metrics.ru/ocenka-vneshnosti-po-foto/): оценка внешности по фото (одежда, силуэт, причёска и макияж) без баллов красоты. Не входит в фитнес-статистику
 
 ## Тарифы (RUB)
 
@@ -29,19 +29,19 @@
 
 ## Страницы и статьи
 
-- https://photo.fitness-ai.ru/ocenka-vneshnosti-po-foto/
-- https://photo.fitness-ai.ru/articles/razbor-obraza-po-foto/
-- https://photo.fitness-ai.ru/articles/procent-zhira-i-osanka-po-foto/
-- https://photo.fitness-ai.ru/articles/video-razbor-360-po-video/
-- https://photo.fitness-ai.ru/articles/ocenka-lica-i-pricheski-bez-ballov/
-- https://photo.fitness-ai.ru/articles/somatotype-ai-analysis/
-- https://photo.fitness-ai.ru/articles/before-after-progress-tracking/
-- https://photo.fitness-ai.ru/articles/ai-coach-psychological-comfort/
-- https://photo.fitness-ai.ru/articles/private-photo-analysis-security/
+- https://body-metrics.ru/ocenka-vneshnosti-po-foto/
+- https://body-metrics.ru/articles/razbor-obraza-po-foto/
+- https://body-metrics.ru/articles/procent-zhira-i-osanka-po-foto/
+- https://body-metrics.ru/articles/video-razbor-360-po-video/
+- https://body-metrics.ru/articles/ocenka-lica-i-pricheski-bez-ballov/
+- https://body-metrics.ru/articles/somatotype-ai-analysis/
+- https://body-metrics.ru/articles/before-after-progress-tracking/
+- https://body-metrics.ru/articles/ai-coach-psychological-comfort/
+- https://body-metrics.ru/articles/private-photo-analysis-security/
 
 ## Контакты
 
 - support@fitness-ai.ru
 - https://t.me/FitnessPlusAI_support_bot
-- Политика: https://photo.fitness-ai.ru/privacy.html
-- Условия: https://photo.fitness-ai.ru/terms.html
+- Политика: https://body-metrics.ru/privacy.html
+- Условия: https://body-metrics.ru/terms.html
