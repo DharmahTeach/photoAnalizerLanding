@@ -84,7 +84,7 @@
     var choice = readChoice();
     if (choice === 'granted') node.textContent = 'Сейчас аналитика включена.';
     else if (choice === 'denied') node.textContent = 'Сейчас аналитика выключена.';
-    else node.textContent = 'Вы ещё не выбирали. Счётчики не запущены.';
+    else node.textContent = 'Сейчас аналитика включена (вы можете отключить её ниже).';
   }
 
   function apply(value) {
@@ -103,11 +103,11 @@
     banner.setAttribute('aria-label', 'Согласие на cookie');
     banner.innerHTML =
       '<div class="bm-cookie-card">' +
-        '<p><strong>Cookie для статистики.</strong> Яндекс.Метрика и Google Analytics включатся, если вы согласны. ' +
+        '<p><strong>Мы используем cookie</strong> (Яндекс.Метрика и GA) для статистики сайта. ' +
         '<a href="/cookies.html">Подробнее</a></p>' +
         '<div class="bm-cookie-actions">' +
-          '<button type="button" class="bm-cookie-ok" data-cookie-choice="granted">Принять</button>' +
-          '<button type="button" class="bm-cookie-no" data-cookie-choice="denied">Только необходимые</button>' +
+          '<button type="button" class="bm-cookie-ok" data-cookie-choice="granted">Понятно</button>' +
+          '<button type="button" class="bm-cookie-no" data-cookie-choice="denied">Отключить</button>' +
         '</div>' +
       '</div>';
     document.body.appendChild(banner);
@@ -135,7 +135,7 @@
   });
 
   var choice = readChoice();
-  if (choice === 'granted') loadAnalytics();
-  else if (choice !== 'denied') showBanner();
+  if (choice !== 'denied') loadAnalytics();
+  if (!choice) showBanner();
   updateStatus();
 })();
